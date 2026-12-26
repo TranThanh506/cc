@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đặt món — Vòng Vui!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="order-page">
+  <input class="sr-only" type="checkbox" id="order-modal">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Vòng Vui!</span>
+      </a>
+      <nav class="pill-nav" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a href="product.html">Sản phẩm</a>
+        <a href="policy.html">Chính sách</a>
+      </nav>
+      <label class="header-cta" for="order-modal" style="cursor:pointer;">Chọn nhiều món</label>
+    </div>
+  </header>
+
+  <main>
+    <section class="order-section">
+      <span id="dau" class="target-hook" aria-hidden="true"></span>
+      <span id="choco" class="target-hook" aria-hidden="true"></span>
+      <span id="matcha" class="target-hook" aria-hidden="true"></span>
+      <span id="duong" class="target-hook" aria-hidden="true"></span>
+      <span id="tra-dao" class="target-hook" aria-hidden="true"></span>
+      <span id="cacao" class="target-hook" aria-hidden="true"></span>
+
+      <div class="aura-layer" aria-hidden="true">
+        <span class="orb order-orb-1"></span>
+        <span class="orb orb-b order-orb-2"></span>
+        <span class="orb orb-c order-orb-3"></span>
+      </div>
+
+      <div class="container">
+        <div class="order-crumb">
+          <div><a href="index.html">Trang chủ</a> / <a href="product.html">Sản phẩm</a> / <span>Đặt món</span></div>
+          <span class="order-mode-pill">Chọn nhanh 6 món</span>
+        </div>
+
+        <div class="order-showcase-shell">
+          <article class="order-detail detail-dau">
+            <div class="order-visual-stage">
+              <span class="stage-badge-tl">Donut thủ công</span>
+              <span class="stage-badge-tr">Bán chạy ★</span>
+              <span class="stage-glow-ring" aria-hidden="true"></span>
+              <span class="stage-glass-ring" aria-hidden="true"></span>
+              <img class="order-main-img" src="images/dau.webp" alt="Bánh donut Dâu Hồng phủ cốm sắc màu">
+              <div class="float-shadow" aria-hidden="true"></div>
+            </div>
+            <div class="order-info-col">
+              <p class="order-eyebrow">Vòng Vui · Mẻ bánh tươi mỗi ngày</p>
+              <h1 class="order-title">Dâu Hồng</h1>
+              <div class="order-price-row">
+                <span class="order-price">25.000đ</span>
+              </div>
+              <p class="order-desc">Cốt bánh mềm xốp nhúng lớp socola dâu hồng chua dịu, điểm xuyết cốm đường nhiều màu giòn vui miệng. Ăn ngon nhất khi dùng ngay cùng Trà Đào mát lạnh.</p>
+              <ul class="spec-list" aria-label="Thông số sản phẩm">
+                <li><span class="spec-label">Trọng lượng</span><span class="spec-val">~75g / chiếc</span></li>
+                <li><span class="spec-label">Độ ngọt</span><span class="spec-val">Vừa · Chua dịu hương dâu</span></li>
+                <li><span class="spec-label">Thành phần chính</span><span class="spec-val">Bột mì, trứng, sữa, dâu, cốm đường</span></li>
+                <li><span class="spec-label">Bảo quản</span><span class="spec-val">Trong ngày · Ngăn mát tối đa 24 giờ</span></li>
+              </ul>
+              <div class="order-actions">
+                <label class="btn btn-pink" for="order-modal">Đặt mua / Chọn nhiều món <span class="btn-arrow">→</span></label>
+                <a class="btn btn-outline-forest" href="policy.html#doi-tra">Xem đổi trả</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="order-detail detail-choco">
+            <div class="order-visual-stage">
+              <span class="stage-badge-tl">Donut thủ công</span>
+              <span class="stage-badge-tr">Đậm cacao</span>
+              <span class="stage-glow-ring" aria-hidden="true"></span>
+              <span class="stage-glass-ring" aria-hidden="true"></span>
+              <img class="order-main-img" src="images/choco.webp" alt="Bánh donut Choco Giòn phủ vụn bánh cacao">
+              <div class="float-shadow" aria-hidden="true"></div>
+            </div>
+            <div class="order-info-col">
+              <p class="order-eyebrow">Vòng Vui · Mẻ bánh tươi mỗi ngày</p>
+              <h1 class="order-title">Choco Giòn</h1>
+              <div class="order-price-row">
+                <span class="order-price">27.000đ</span>
+              </div>
+              <p class="order-desc">Lớp phủ cacao đậm đà hòa quyện cùng vụn bánh bơ giòn rụm, thơm nồng mùi socola nhưng vẫn cân bằng vị ngọt để ăn không ngán.</p>
+              <ul class="spec-list" aria-label="Thông số sản phẩm">
+                <li><span class="spec-label">Trọng lượng</span><span class="spec-val">~80g / chiếc</span></li>
+                <li><span class="spec-label">Độ ngọt</span><span class="spec-val">Đậm vừa · Thơm cacao</span></li>
+                <li><span class="spec-label">Thành phần chính</span><span class="spec-val">Bột mì, cacao, bơ, trứng, vụn bánh</span></li>
+                <li><span class="spec-label">Bảo quản</span><span class="spec-val">Trong ngày · Ngăn mát tối đa 24 giờ</span></li>
+              </ul>
+              <div class="order-actions">
+                <label class="btn btn-pink" for="order-modal">Đặt mua / Chọn nhiều món <span class="btn-arrow">→</span></label>
+                <a class="btn btn-outline-forest" href="policy.html#doi-tra">Xem đổi trả</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="order-detail detail-matcha">
+            <div class="order-visual-stage">
+              <span class="stage-badge-tl">Donut thủ công</span>
+              <span class="stage-badge-tr">Ít ngọt</span>
+              <span class="stage-glow-ring" aria-hidden="true"></span>
+              <span class="stage-glass-ring" aria-hidden="true"></span>
+              <img class="order-main-img" src="images/matcha.webp" alt="Bánh donut Mây Matcha kem trà xanh">
+              <div class="float-shadow" aria-hidden="true"></div>
+            </div>
+            <div class="order-info-col">
+              <p class="order-eyebrow">Vòng Vui · Mẻ bánh tươi mỗi ngày</p>
+              <h1 class="order-title">Mây Matcha</h1>
+              <div class="order-price-row">
+                <span class="order-price">28.000đ</span>
+              </div>
+              <p class="order-desc">Phủ kem trà xanh mịn mượt, thoảng vị đắng nhẹ tinh tế và hậu vị thanh mát. Lựa chọn lý tưởng cho bạn thích bánh ít ngọt và nhẹ bụng.</p>
+              <ul class="spec-list" aria-label="Thông số sản phẩm">
+                <li><span class="spec-label">Trọng lượng</span><span class="spec-val">~75g / chiếc</span></li>
+                <li><span class="spec-label">Độ ngọt</span><span class="spec-val">Ít ngọt · Thanh dịu trà xanh</span></li>
+                <li><span class="spec-label">Thành phần chính</span><span class="spec-val">Bột mì, bột matcha, kem sữa, trứng</span></li>
+                <li><span class="spec-label">Bảo quản</span><span class="spec-val">Trong ngày · Ngăn mát tối đa 24 giờ</span></li>
+              </ul>
+              <div class="order-actions">
+                <label class="btn btn-pink" for="order-modal">Đặt mua / Chọn nhiều món <span class="btn-arrow">→</span></label>
+                <a class="btn btn-outline-forest" href="policy.html#doi-tra">Xem đổi trả</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="order-detail detail-duong">
+            <div class="order-visual-stage">
+              <span class="stage-badge-tl">Donut thủ công</span>
+              <span class="stage-badge-tr gold">Cổ điển</span>
+              <span class="stage-glow-ring" aria-hidden="true"></span>
+              <span class="stage-glass-ring" aria-hidden="true"></span>
+              <img class="order-main-img" src="images/duong.webp" alt="Bánh donut Vòng Đường áo đường mịn cổ điển">
+              <div class="float-shadow" aria-hidden="true"></div>
+            </div>
+            <div class="order-info-col">
+              <p class="order-eyebrow">Vòng Vui · Mẻ bánh tươi mỗi ngày</p>
+              <h1 class="order-title">Vòng Đường</h1>
+              <div class="order-price-row">
+                <span class="order-price">22.000đ</span>
+              </div>
+              <p class="order-desc">Phiên bản nguyên bản vàng ươm chiên mới mỗi sáng, phủ lớp đường mịn tan nhẹ trên môi để tôn trọn độ bông mềm và mùi bơ sữa tự nhiên.</p>
+              <ul class="spec-list" aria-label="Thông số sản phẩm">
+                <li><span class="spec-label">Trọng lượng</span><span class="spec-val">~70g / chiếc</span></li>
+                <li><span class="spec-label">Độ ngọt</span><span class="spec-val">Nhẹ nhàng · Cổ điển dễ ăn</span></li>
+                <li><span class="spec-label">Thành phần chính</span><span class="spec-val">Bột mì, trứng, sữa tươi, đường mịn</span></li>
+                <li><span class="spec-label">Bảo quản</span><span class="spec-val">Trong ngày · Ngăn mát tối đa 24 giờ</span></li>
+              </ul>
+              <div class="order-actions">
+                <label class="btn btn-pink" for="order-modal">Đặt mua / Chọn nhiều món <span class="btn-arrow">→</span></label>
+                <a class="btn btn-outline-forest" href="policy.html#doi-tra">Xem đổi trả</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="order-detail detail-tra-dao">
+            <div class="order-visual-stage">
+              <span class="stage-badge-tl">Đồ uống mát lạnh</span>
+              <span class="stage-badge-tr gold">Giải ngấy</span>
+              <span class="stage-glow-ring" aria-hidden="true"></span>
+              <span class="stage-glass-ring" aria-hidden="true"></span>
+              <img class="order-main-img" src="images/tra-dao.webp" alt="Ly Trà Đào ủ lạnh kèm đào miếng">
+              <div class="float-shadow" aria-hidden="true"></div>
+            </div>
+            <div class="order-info-col">
+              <p class="order-eyebrow">Vòng Vui · Mẻ bánh tươi mỗi ngày</p>
+              <h1 class="order-title">Trà Đào</h1>
+              <div class="order-price-row">
+                <span class="order-price">25.000đ</span>
+              </div>
+              <p class="order-desc">Trà đen ủ lạnh giữ nguyên vị chát nhẹ, kết hợp đào miếng vàng giòn và hương thơm dịu. Uống kèm bánh donut giúp cân bằng vị cực đã.</p>
+              <ul class="spec-list" aria-label="Thông số sản phẩm">
+                <li><span class="spec-label">Dung tích</span><span class="spec-val">500 ml / ly</span></li>
+                <li><span class="spec-label">Độ ngọt</span><span class="spec-val">Vừa · Thanh mát dễ uống</span></li>
+                <li><span class="spec-label">Thành phần chính</span><span class="spec-val">Trà đen ủ lạnh, đào miếng, siro đào</span></li>
+                <li><span class="spec-label">Phục vụ</span><span class="spec-val">Uống lạnh · Ngon nhất trong 2 giờ</span></li>
+              </ul>
+              <div class="order-actions">
+                <label class="btn btn-pink" for="order-modal">Đặt mua / Chọn nhiều món <span class="btn-arrow">→</span></label>
+                <a class="btn btn-outline-forest" href="policy.html#doi-tra">Xem đổi trả</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="order-detail detail-cacao">
+            <div class="order-visual-stage">
+              <span class="stage-badge-tl">Đồ uống mát lạnh</span>
+              <span class="stage-badge-tr">Béo nhẹ</span>
+              <span class="stage-glow-ring" aria-hidden="true"></span>
+              <span class="stage-glass-ring" aria-hidden="true"></span>
+              <img class="order-main-img" src="images/cacao.webp" alt="Ly Cacao Sữa đá lạnh béo nhẹ">
+              <div class="float-shadow" aria-hidden="true"></div>
+            </div>
+            <div class="order-info-col">
+              <p class="order-eyebrow">Vòng Vui · Mẻ bánh tươi mỗi ngày</p>
+              <h1 class="order-title">Cacao Sữa</h1>
+              <div class="order-price-row">
+                <span class="order-price">29.000đ</span>
+              </div>
+              <p class="order-desc">Cacao nguyên chất đánh mịn cùng sữa tươi béo nhẹ và lớp kem bồng bềnh bên trên. Ngon nhất khi lắc đều cùng đá lạnh cho buổi chiều tỉnh táo.</p>
+              <ul class="spec-list" aria-label="Thông số sản phẩm">
+                <li><span class="spec-label">Dung tích</span><span class="spec-val">350 ml / ly</span></li>
+                <li><span class="spec-label">Độ ngọt</span><span class="spec-val">Vừa · Đậm cacao béo nhẹ</span></li>
+                <li><span class="spec-label">Thành phần chính</span><span class="spec-val">Cacao nguyên chất, sữa tươi, đá</span></li>
+                <li><span class="spec-label">Phục vụ</span><span class="spec-val">Đá lạnh · Ngon nhất trong 2 giờ</span></li>
+              </ul>
+              <div class="order-actions">
+                <label class="btn btn-pink" for="order-modal">Đặt mua / Chọn nhiều món <span class="btn-arrow">→</span></label>
+                <a class="btn btn-outline-forest" href="policy.html#doi-tra">Xem đổi trả</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <section class="other-section" aria-label="Chọn sản phẩm khác">
+          <div class="other-head">
+            <h2>Chọn sản phẩm khác</h2>
+            <span class="other-hint">Chạm vào 1 món để đổi khung xem &amp; đặt mua ngay</span>
+          </div>
+          <div class="other-grid">
+            <a class="other-card thumb-dau" href="#dau">
+              <div class="other-thumb-box"><img src="images/dau.webp" alt="Dâu Hồng"></div>
+              <strong>Dâu Hồng</strong>
+              <span>25.000đ</span>
+            </a>
+            <a class="other-card thumb-choco" href="#choco">
+              <div class="other-thumb-box"><img src="images/choco.webp" alt="Choco Giòn"></div>
+              <strong>Choco Giòn</strong>
+              <span>27.000đ</span>
+            </a>
+            <a class="other-card thumb-matcha" href="#matcha">
+              <div class="other-thumb-box"><img src="images/matcha.webp" alt="Mây Matcha"></div>
+              <strong>Mây Matcha</strong>
+              <span>28.000đ</span>
+            </a>
+            <a class="other-card thumb-duong" href="#duong">
+              <div class="other-thumb-box"><img src="images/duong.webp" alt="Vòng Đường"></div>
+              <strong>Vòng Đường</strong>
+              <span>22.000đ</span>
+            </a>
+            <a class="other-card thumb-tra-dao" href="#tra-dao">
+              <div class="other-thumb-box"><img src="images/tra-dao.webp" alt="Trà Đào"></div>
+              <strong>Trà Đào</strong>
+              <span>25.000đ</span>
+            </a>
+            <a class="other-card thumb-cacao" href="#cacao">
+              <div class="other-thumb-box"><img src="images/cacao.webp" alt="Cacao Sữa"></div>
+              <strong>Cacao Sữa</strong>
+              <span>29.000đ</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wire-footer">
+    <div class="container wire-footer-grid">
+      <div class="wf-col">
+        <strong>Tiệm Donut Vòng Vui</strong>
+        <span>© 2026 · Bánh tươi mỗi sáng</span>
+      </div>
+      <div class="wf-col wf-center">
+        <strong>Liên hệ</strong>
+        <span>0900 123 456 · hello@vongvui.example</span>
+      </div>
+      <div class="wf-col wf-right">
+        <strong>Nhóm Vòng Vui</strong>
+        <span>Lớp 12 Tin · THPT Chuyên Chu Văn An, Gia Lai</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Popup kính mờ 3D cho phép chọn nhiều món cùng lúc -->
+  <div class="order-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <label class="modal-close-cover" for="order-modal" aria-label="Đóng cửa sổ đặt mua"></label>
+    <div class="order-modal-card">
+      <div class="modal-head">
+        <h3 id="modal-title">Phiếu đặt nhiều món</h3>
+        <label class="modal-x" for="order-modal" aria-label="Đóng">&times;</label>
+      </div>
+
+      <form action="order.html#order-ok" method="get">
+        <p class="modal-subtitle">Chọn món và bấm dấu <strong>+</strong> để điều chỉnh số lượng:</p>
+        <div class="modal-multi-grid">
+          <div class="modal-qty-item">
+            <input class="sr-only q-cb q-0" type="radio" name="qty_dau" id="md-dau-0" value="0">
+            <input class="sr-only q-cb q-1" type="radio" name="qty_dau" id="md-dau-1" value="1" checked>
+            <input class="sr-only q-cb q-2" type="radio" name="qty_dau" id="md-dau-2" value="2">
+            <input class="sr-only q-cb q-3" type="radio" name="qty_dau" id="md-dau-3" value="3">
+            <input class="sr-only q-cb q-4" type="radio" name="qty_dau" id="md-dau-4" value="4">
+            <input class="sr-only q-cb q-5" type="radio" name="qty_dau" id="md-dau-5" value="5">
+            <input class="sr-only q-cb q-6" type="radio" name="qty_dau" id="md-dau-6" value="6">
+            <input class="sr-only q-cb q-7" type="radio" name="qty_dau" id="md-dau-7" value="7">
+            <input class="sr-only q-cb q-8" type="radio" name="qty_dau" id="md-dau-8" value="8">
+            <input class="sr-only q-cb q-9" type="radio" name="qty_dau" id="md-dau-9" value="9">
+            <input class="sr-only q-cb q-10" type="radio" name="qty_dau" id="md-dau-10" value="10">
+            <input class="sr-only q-cb q-11" type="radio" name="qty_dau" id="md-dau-11" value="11">
+            <input class="sr-only q-cb q-12" type="radio" name="qty_dau" id="md-dau-12" value="12">
+            <input class="sr-only q-cb q-13" type="radio" name="qty_dau" id="md-dau-13" value="13">
+            <input class="sr-only q-cb q-14" type="radio" name="qty_dau" id="md-dau-14" value="14">
+            <input class="sr-only q-cb q-15" type="radio" name="qty_dau" id="md-dau-15" value="15">
+            <input class="sr-only q-cb q-16" type="radio" name="qty_dau" id="md-dau-16" value="16">
+            <input class="sr-only q-cb q-17" type="radio" name="qty_dau" id="md-dau-17" value="17">
+            <input class="sr-only q-cb q-18" type="radio" name="qty_dau" id="md-dau-18" value="18">
+            <input class="sr-only q-cb q-19" type="radio" name="qty_dau" id="md-dau-19" value="19">
+            <input class="sr-only q-cb q-20" type="radio" name="qty_dau" id="md-dau-20" value="20">
+            <div class="multi-item">
+              <label class="mi-pick-overlay" for="md-dau-1" aria-label="Chọn Dâu Hồng"></label>
+              <img src="images/dau.webp" alt="Dâu Hồng">
+              <span class="mi-info"><strong>Dâu Hồng</strong><span>25.000đ</span></span>
+              <div class="qty-stepper" aria-label="Số lượng Dâu Hồng">
+                <span class="qty-dec">
+                  <label class="qd-1" for="md-dau-0" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-2" for="md-dau-1" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-3" for="md-dau-2" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-4" for="md-dau-3" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-5" for="md-dau-4" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-6" for="md-dau-5" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-7" for="md-dau-6" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-8" for="md-dau-7" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-9" for="md-dau-8" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-10" for="md-dau-9" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-11" for="md-dau-10" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-12" for="md-dau-11" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-13" for="md-dau-12" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-14" for="md-dau-13" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-15" for="md-dau-14" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-16" for="md-dau-15" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-17" for="md-dau-16" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-18" for="md-dau-17" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-19" for="md-dau-18" aria-label="Giảm số lượng Dâu Hồng"></label>
+                  <label class="qd-20" for="md-dau-19" aria-label="Giảm số lượng Dâu Hồng"></label>
+                </span>
+                <span class="qty-num" aria-live="polite"></span>
+                <span class="qty-inc">
+                  <label class="qi-0" for="md-dau-1" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-1" for="md-dau-2" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-2" for="md-dau-3" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-3" for="md-dau-4" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-4" for="md-dau-5" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-5" for="md-dau-6" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-6" for="md-dau-7" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-7" for="md-dau-8" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-8" for="md-dau-9" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-9" for="md-dau-10" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-10" for="md-dau-11" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-11" for="md-dau-12" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-12" for="md-dau-13" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-13" for="md-dau-14" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-14" for="md-dau-15" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-15" for="md-dau-16" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-16" for="md-dau-17" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-17" for="md-dau-18" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-18" for="md-dau-19" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <label class="qi-19" for="md-dau-20" aria-label="Tăng số lượng Dâu Hồng"></label>
+                  <span class="qi-20 qi-max" aria-disabled="true" title="Tối đa 20"></span>
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="modal-qty-item">
+            <input class="sr-only q-cb q-0" type="radio" name="qty_choco" id="md-choco-0" value="0" checked>
+            <input class="sr-only q-cb q-1" type="radio" name="qty_choco" id="md-choco-1" value="1">
+            <input class="sr-only q-cb q-2" type="radio" name="qty_choco" id="md-choco-2" value="2">
+            <input class="sr-only q-cb q-3" type="radio" name="qty_choco" id="md-choco-3" value="3">
+            <input class="sr-only q-cb q-4" type="radio" name="qty_choco" id="md-choco-4" value="4">
+            <input class="sr-only q-cb q-5" type="radio" name="qty_choco" id="md-choco-5" value="5">
+            <input class="sr-only q-cb q-6" type="radio" name="qty_choco" id="md-choco-6" value="6">
+            <input class="sr-only q-cb q-7" type="radio" name="qty_choco" id="md-choco-7" value="7">
+            <input class="sr-only q-cb q-8" type="radio" name="qty_choco" id="md-choco-8" value="8">
+            <input class="sr-only q-cb q-9" type="radio" name="qty_choco" id="md-choco-9" value="9">
+            <input class="sr-only q-cb q-10" type="radio" name="qty_choco" id="md-choco-10" value="10">
+            <input class="sr-only q-cb q-11" type="radio" name="qty_choco" id="md-choco-11" value="11">
+            <input class="sr-only q-cb q-12" type="radio" name="qty_choco" id="md-choco-12" value="12">
+            <input class="sr-only q-cb q-13" type="radio" name="qty_choco" id="md-choco-13" value="13">
+            <input class="sr-only q-cb q-14" type="radio" name="qty_choco" id="md-choco-14" value="14">
+            <input class="sr-only q-cb q-15" type="radio" name="qty_choco" id="md-choco-15" value="15">
+            <input class="sr-only q-cb q-16" type="radio" name="qty_choco" id="md-choco-16" value="16">
+            <input class="sr-only q-cb q-17" type="radio" name="qty_choco" id="md-choco-17" value="17">
+            <input class="sr-only q-cb q-18" type="radio" name="qty_choco" id="md-choco-18" value="18">
+            <input class="sr-only q-cb q-19" type="radio" name="qty_choco" id="md-choco-19" value="19">
+            <input class="sr-only q-cb q-20" type="radio" name="qty_choco" id="md-choco-20" value="20">
+            <div class="multi-item">
+              <label class="mi-pick-overlay" for="md-choco-1" aria-label="Chọn Choco Giòn"></label>
+              <img src="images/choco.webp" alt="Choco Giòn">
+              <span class="mi-info"><strong>Choco Giòn</strong><span>27.000đ</span></span>
+              <div class="qty-stepper" aria-label="Số lượng Choco Giòn">
+                <span class="qty-dec">
+                  <label class="qd-1" for="md-choco-0" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-2" for="md-choco-1" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-3" for="md-choco-2" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-4" for="md-choco-3" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-5" for="md-choco-4" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-6" for="md-choco-5" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-7" for="md-choco-6" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-8" for="md-choco-7" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-9" for="md-choco-8" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-10" for="md-choco-9" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-11" for="md-choco-10" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-12" for="md-choco-11" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-13" for="md-choco-12" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-14" for="md-choco-13" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-15" for="md-choco-14" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-16" for="md-choco-15" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-17" for="md-choco-16" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-18" for="md-choco-17" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-19" for="md-choco-18" aria-label="Giảm số lượng Choco Giòn"></label>
+                  <label class="qd-20" for="md-choco-19" aria-label="Giảm số lượng Choco Giòn"></label>
+                </span>
+                <span class="qty-num" aria-live="polite"></span>
+                <span class="qty-inc">
+                  <label class="qi-0" for="md-choco-1" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-1" for="md-choco-2" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-2" for="md-choco-3" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-3" for="md-choco-4" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-4" for="md-choco-5" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-5" for="md-choco-6" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-6" for="md-choco-7" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-7" for="md-choco-8" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-8" for="md-choco-9" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-9" for="md-choco-10" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-10" for="md-choco-11" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-11" for="md-choco-12" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-12" for="md-choco-13" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-13" for="md-choco-14" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-14" for="md-choco-15" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-15" for="md-choco-16" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-16" for="md-choco-17" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-17" for="md-choco-18" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-18" for="md-choco-19" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <label class="qi-19" for="md-choco-20" aria-label="Tăng số lượng Choco Giòn"></label>
+                  <span class="qi-20 qi-max" aria-disabled="true" title="Tối đa 20"></span>
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="modal-qty-item">
+            <input class="sr-only q-cb q-0" type="radio" name="qty_matcha" id="md-matcha-0" value="0" checked>
+            <input class="sr-only q-cb q-1" type="radio" name="qty_matcha" id="md-matcha-1" value="1">
+            <input class="sr-only q-cb q-2" type="radio" name="qty_matcha" id="md-matcha-2" value="2">
+            <input class="sr-only q-cb q-3" type="radio" name="qty_matcha" id="md-matcha-3" value="3">
+            <input class="sr-only q-cb q-4" type="radio" name="qty_matcha" id="md-matcha-4" value="4">
+            <input class="sr-only q-cb q-5" type="radio" name="qty_matcha" id="md-matcha-5" value="5">
+            <input class="sr-only q-cb q-6" type="radio" name="qty_matcha" id="md-matcha-6" value="6">
+            <input class="sr-only q-cb q-7" type="radio" name="qty_matcha" id="md-matcha-7" value="7">
+            <input class="sr-only q-cb q-8" type="radio" name="qty_matcha" id="md-matcha-8" value="8">
+            <input class="sr-only q-cb q-9" type="radio" name="qty_matcha" id="md-matcha-9" value="9">
+            <input class="sr-only q-cb q-10" type="radio" name="qty_matcha" id="md-matcha-10" value="10">
+            <input class="sr-only q-cb q-11" type="radio" name="qty_matcha" id="md-matcha-11" value="11">
+            <input class="sr-only q-cb q-12" type="radio" name="qty_matcha" id="md-matcha-12" value="12">
+            <input class="sr-only q-cb q-13" type="radio" name="qty_matcha" id="md-matcha-13" value="13">
+            <input class="sr-only q-cb q-14" type="radio" name="qty_matcha" id="md-matcha-14" value="14">
+            <input class="sr-only q-cb q-15" type="radio" name="qty_matcha" id="md-matcha-15" value="15">
+            <input class="sr-only q-cb q-16" type="radio" name="qty_matcha" id="md-matcha-16" value="16">
+            <input class="sr-only q-cb q-17" type="radio" name="qty_matcha" id="md-matcha-17" value="17">
+            <input class="sr-only q-cb q-18" type="radio" name="qty_matcha" id="md-matcha-18" value="18">
+            <input class="sr-only q-cb q-19" type="radio" name="qty_matcha" id="md-matcha-19" value="19">
+            <input class="sr-only q-cb q-20" type="radio" name="qty_matcha" id="md-matcha-20" value="20">
+            <div class="multi-item">
+              <label class="mi-pick-overlay" for="md-matcha-1" aria-label="Chọn Mây Matcha"></label>
+              <img src="images/matcha.webp" alt="Mây Matcha">
+              <span class="mi-info"><strong>Mây Matcha</strong><span>28.000đ</span></span>
+              <div class="qty-stepper" aria-label="Số lượng Mây Matcha">
+                <span class="qty-dec">
+                  <label class="qd-1" for="md-matcha-0" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-2" for="md-matcha-1" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-3" for="md-matcha-2" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-4" for="md-matcha-3" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-5" for="md-matcha-4" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-6" for="md-matcha-5" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-7" for="md-matcha-6" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-8" for="md-matcha-7" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-9" for="md-matcha-8" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-10" for="md-matcha-9" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-11" for="md-matcha-10" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-12" for="md-matcha-11" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-13" for="md-matcha-12" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-14" for="md-matcha-13" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-15" for="md-matcha-14" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-16" for="md-matcha-15" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-17" for="md-matcha-16" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-18" for="md-matcha-17" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-19" for="md-matcha-18" aria-label="Giảm số lượng Mây Matcha"></label>
+                  <label class="qd-20" for="md-matcha-19" aria-label="Giảm số lượng Mây Matcha"></label>
+                </span>
+                <span class="qty-num" aria-live="polite"></span>
+                <span class="qty-inc">
+                  <label class="qi-0" for="md-matcha-1" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-1" for="md-matcha-2" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-2" for="md-matcha-3" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-3" for="md-matcha-4" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-4" for="md-matcha-5" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-5" for="md-matcha-6" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-6" for="md-matcha-7" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-7" for="md-matcha-8" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-8" for="md-matcha-9" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-9" for="md-matcha-10" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-10" for="md-matcha-11" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-11" for="md-matcha-12" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-12" for="md-matcha-13" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-13" for="md-matcha-14" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-14" for="md-matcha-15" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-15" for="md-matcha-16" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-16" for="md-matcha-17" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-17" for="md-matcha-18" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-18" for="md-matcha-19" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <label class="qi-19" for="md-matcha-20" aria-label="Tăng số lượng Mây Matcha"></label>
+                  <span class="qi-20 qi-max" aria-disabled="true" title="Tối đa 20"></span>
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="modal-qty-item">
+            <input class="sr-only q-cb q-0" type="radio" name="qty_duong" id="md-duong-0" value="0" checked>
+            <input class="sr-only q-cb q-1" type="radio" name="qty_duong" id="md-duong-1" value="1">
+            <input class="sr-only q-cb q-2" type="radio" name="qty_duong" id="md-duong-2" value="2">
+            <input class="sr-only q-cb q-3" type="radio" name="qty_duong" id="md-duong-3" value="3">
+            <input class="sr-only q-cb q-4" type="radio" name="qty_duong" id="md-duong-4" value="4">
+            <input class="sr-only q-cb q-5" type="radio" name="qty_duong" id="md-duong-5" value="5">
+            <input class="sr-only q-cb q-6" type="radio" name="qty_duong" id="md-duong-6" value="6">
+            <input class="sr-only q-cb q-7" type="radio" name="qty_duong" id="md-duong-7" value="7">
+            <input class="sr-only q-cb q-8" type="radio" name="qty_duong" id="md-duong-8" value="8">
+            <input class="sr-only q-cb q-9" type="radio" name="qty_duong" id="md-duong-9" value="9">
+            <input class="sr-only q-cb q-10" type="radio" name="qty_duong" id="md-duong-10" value="10">
+            <input class="sr-only q-cb q-11" type="radio" name="qty_duong" id="md-duong-11" value="11">
+            <input class="sr-only q-cb q-12" type="radio" name="qty_duong" id="md-duong-12" value="12">
+            <input class="sr-only q-cb q-13" type="radio" name="qty_duong" id="md-duong-13" value="13">
+            <input class="sr-only q-cb q-14" type="radio" name="qty_duong" id="md-duong-14" value="14">
+            <input class="sr-only q-cb q-15" type="radio" name="qty_duong" id="md-duong-15" value="15">
+            <input class="sr-only q-cb q-16" type="radio" name="qty_duong" id="md-duong-16" value="16">
+            <input class="sr-only q-cb q-17" type="radio" name="qty_duong" id="md-duong-17" value="17">
+            <input class="sr-only q-cb q-18" type="radio" name="qty_duong" id="md-duong-18" value="18">
+            <input class="sr-only q-cb q-19" type="radio" name="qty_duong" id="md-duong-19" value="19">
+            <input class="sr-only q-cb q-20" type="radio" name="qty_duong" id="md-duong-20" value="20">
+            <div class="multi-item">
+              <label class="mi-pick-overlay" for="md-duong-1" aria-label="Chọn Vòng Đường"></label>
+              <img src="images/duong.webp" alt="Vòng Đường">
+              <span class="mi-info"><strong>Vòng Đường</strong><span>22.000đ</span></span>
+              <div class="qty-stepper" aria-label="Số lượng Vòng Đường">
+                <span class="qty-dec">
+                  <label class="qd-1" for="md-duong-0" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-2" for="md-duong-1" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-3" for="md-duong-2" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-4" for="md-duong-3" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-5" for="md-duong-4" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-6" for="md-duong-5" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-7" for="md-duong-6" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-8" for="md-duong-7" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-9" for="md-duong-8" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-10" for="md-duong-9" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-11" for="md-duong-10" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-12" for="md-duong-11" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-13" for="md-duong-12" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-14" for="md-duong-13" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-15" for="md-duong-14" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-16" for="md-duong-15" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-17" for="md-duong-16" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-18" for="md-duong-17" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-19" for="md-duong-18" aria-label="Giảm số lượng Vòng Đường"></label>
+                  <label class="qd-20" for="md-duong-19" aria-label="Giảm số lượng Vòng Đường"></label>
+                </span>
+                <span class="qty-num" aria-live="polite"></span>
+                <span class="qty-inc">
+                  <label class="qi-0" for="md-duong-1" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-1" for="md-duong-2" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-2" for="md-duong-3" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-3" for="md-duong-4" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-4" for="md-duong-5" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-5" for="md-duong-6" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-6" for="md-duong-7" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-7" for="md-duong-8" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-8" for="md-duong-9" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-9" for="md-duong-10" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-10" for="md-duong-11" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-11" for="md-duong-12" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-12" for="md-duong-13" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-13" for="md-duong-14" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-14" for="md-duong-15" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-15" for="md-duong-16" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-16" for="md-duong-17" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-17" for="md-duong-18" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-18" for="md-duong-19" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <label class="qi-19" for="md-duong-20" aria-label="Tăng số lượng Vòng Đường"></label>
+                  <span class="qi-20 qi-max" aria-disabled="true" title="Tối đa 20"></span>
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="modal-qty-item">
+            <input class="sr-only q-cb q-0" type="radio" name="qty_tradao" id="md-tradao-0" value="0" checked>
+            <input class="sr-only q-cb q-1" type="radio" name="qty_tradao" id="md-tradao-1" value="1">
+            <input class="sr-only q-cb q-2" type="radio" name="qty_tradao" id="md-tradao-2" value="2">
+            <input class="sr-only q-cb q-3" type="radio" name="qty_tradao" id="md-tradao-3" value="3">
+            <input class="sr-only q-cb q-4" type="radio" name="qty_tradao" id="md-tradao-4" value="4">
+            <input class="sr-only q-cb q-5" type="radio" name="qty_tradao" id="md-tradao-5" value="5">
+            <input class="sr-only q-cb q-6" type="radio" name="qty_tradao" id="md-tradao-6" value="6">
+            <input class="sr-only q-cb q-7" type="radio" name="qty_tradao" id="md-tradao-7" value="7">
+            <input class="sr-only q-cb q-8" type="radio" name="qty_tradao" id="md-tradao-8" value="8">
+            <input class="sr-only q-cb q-9" type="radio" name="qty_tradao" id="md-tradao-9" value="9">
+            <input class="sr-only q-cb q-10" type="radio" name="qty_tradao" id="md-tradao-10" value="10">
+            <input class="sr-only q-cb q-11" type="radio" name="qty_tradao" id="md-tradao-11" value="11">
+            <input class="sr-only q-cb q-12" type="radio" name="qty_tradao" id="md-tradao-12" value="12">
+            <input class="sr-only q-cb q-13" type="radio" name="qty_tradao" id="md-tradao-13" value="13">
+            <input class="sr-only q-cb q-14" type="radio" name="qty_tradao" id="md-tradao-14" value="14">
+            <input class="sr-only q-cb q-15" type="radio" name="qty_tradao" id="md-tradao-15" value="15">
+            <input class="sr-only q-cb q-16" type="radio" name="qty_tradao" id="md-tradao-16" value="16">
+            <input class="sr-only q-cb q-17" type="radio" name="qty_tradao" id="md-tradao-17" value="17">
+            <input class="sr-only q-cb q-18" type="radio" name="qty_tradao" id="md-tradao-18" value="18">
+            <input class="sr-only q-cb q-19" type="radio" name="qty_tradao" id="md-tradao-19" value="19">
+            <input class="sr-only q-cb q-20" type="radio" name="qty_tradao" id="md-tradao-20" value="20">
+            <div class="multi-item">
+              <label class="mi-pick-overlay" for="md-tradao-1" aria-label="Chọn Trà Đào"></label>
+              <img src="images/tra-dao.webp" alt="Trà Đào">
+              <span class="mi-info"><strong>Trà Đào</strong><span>25.000đ</span></span>
+              <div class="qty-stepper" aria-label="Số lượng Trà Đào">
+                <span class="qty-dec">
+                  <label class="qd-1" for="md-tradao-0" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-2" for="md-tradao-1" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-3" for="md-tradao-2" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-4" for="md-tradao-3" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-5" for="md-tradao-4" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-6" for="md-tradao-5" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-7" for="md-tradao-6" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-8" for="md-tradao-7" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-9" for="md-tradao-8" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-10" for="md-tradao-9" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-11" for="md-tradao-10" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-12" for="md-tradao-11" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-13" for="md-tradao-12" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-14" for="md-tradao-13" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-15" for="md-tradao-14" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-16" for="md-tradao-15" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-17" for="md-tradao-16" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-18" for="md-tradao-17" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-19" for="md-tradao-18" aria-label="Giảm số lượng Trà Đào"></label>
+                  <label class="qd-20" for="md-tradao-19" aria-label="Giảm số lượng Trà Đào"></label>
+                </span>
+                <span class="qty-num" aria-live="polite"></span>
+                <span class="qty-inc">
+                  <label class="qi-0" for="md-tradao-1" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-1" for="md-tradao-2" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-2" for="md-tradao-3" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-3" for="md-tradao-4" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-4" for="md-tradao-5" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-5" for="md-tradao-6" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-6" for="md-tradao-7" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-7" for="md-tradao-8" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-8" for="md-tradao-9" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-9" for="md-tradao-10" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-10" for="md-tradao-11" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-11" for="md-tradao-12" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-12" for="md-tradao-13" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-13" for="md-tradao-14" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-14" for="md-tradao-15" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-15" for="md-tradao-16" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-16" for="md-tradao-17" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-17" for="md-tradao-18" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-18" for="md-tradao-19" aria-label="Tăng số lượng Trà Đào"></label>
+                  <label class="qi-19" for="md-tradao-20" aria-label="Tăng số lượng Trà Đào"></label>
+                  <span class="qi-20 qi-max" aria-disabled="true" title="Tối đa 20"></span>
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="modal-qty-item">
+            <input class="sr-only q-cb q-0" type="radio" name="qty_cacao" id="md-cacao-0" value="0" checked>
+            <input class="sr-only q-cb q-1" type="radio" name="qty_cacao" id="md-cacao-1" value="1">
+            <input class="sr-only q-cb q-2" type="radio" name="qty_cacao" id="md-cacao-2" value="2">
+            <input class="sr-only q-cb q-3" type="radio" name="qty_cacao" id="md-cacao-3" value="3">
+            <input class="sr-only q-cb q-4" type="radio" name="qty_cacao" id="md-cacao-4" value="4">
+            <input class="sr-only q-cb q-5" type="radio" name="qty_cacao" id="md-cacao-5" value="5">
+            <input class="sr-only q-cb q-6" type="radio" name="qty_cacao" id="md-cacao-6" value="6">
+            <input class="sr-only q-cb q-7" type="radio" name="qty_cacao" id="md-cacao-7" value="7">
+            <input class="sr-only q-cb q-8" type="radio" name="qty_cacao" id="md-cacao-8" value="8">
+            <input class="sr-only q-cb q-9" type="radio" name="qty_cacao" id="md-cacao-9" value="9">
+            <input class="sr-only q-cb q-10" type="radio" name="qty_cacao" id="md-cacao-10" value="10">
+            <input class="sr-only q-cb q-11" type="radio" name="qty_cacao" id="md-cacao-11" value="11">
+            <input class="sr-only q-cb q-12" type="radio" name="qty_cacao" id="md-cacao-12" value="12">
+            <input class="sr-only q-cb q-13" type="radio" name="qty_cacao" id="md-cacao-13" value="13">
+            <input class="sr-only q-cb q-14" type="radio" name="qty_cacao" id="md-cacao-14" value="14">
+            <input class="sr-only q-cb q-15" type="radio" name="qty_cacao" id="md-cacao-15" value="15">
+            <input class="sr-only q-cb q-16" type="radio" name="qty_cacao" id="md-cacao-16" value="16">
+            <input class="sr-only q-cb q-17" type="radio" name="qty_cacao" id="md-cacao-17" value="17">
+            <input class="sr-only q-cb q-18" type="radio" name="qty_cacao" id="md-cacao-18" value="18">
+            <input class="sr-only q-cb q-19" type="radio" name="qty_cacao" id="md-cacao-19" value="19">
+            <input class="sr-only q-cb q-20" type="radio" name="qty_cacao" id="md-cacao-20" value="20">
+            <div class="multi-item">
+              <label class="mi-pick-overlay" for="md-cacao-1" aria-label="Chọn Cacao Sữa"></label>
+              <img src="images/cacao.webp" alt="Cacao Sữa">
+              <span class="mi-info"><strong>Cacao Sữa</strong><span>29.000đ</span></span>
+              <div class="qty-stepper" aria-label="Số lượng Cacao Sữa">
+                <span class="qty-dec">
+                  <label class="qd-1" for="md-cacao-0" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-2" for="md-cacao-1" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-3" for="md-cacao-2" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-4" for="md-cacao-3" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-5" for="md-cacao-4" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-6" for="md-cacao-5" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-7" for="md-cacao-6" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-8" for="md-cacao-7" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-9" for="md-cacao-8" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-10" for="md-cacao-9" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-11" for="md-cacao-10" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-12" for="md-cacao-11" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-13" for="md-cacao-12" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-14" for="md-cacao-13" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-15" for="md-cacao-14" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-16" for="md-cacao-15" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-17" for="md-cacao-16" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-18" for="md-cacao-17" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-19" for="md-cacao-18" aria-label="Giảm số lượng Cacao Sữa"></label>
+                  <label class="qd-20" for="md-cacao-19" aria-label="Giảm số lượng Cacao Sữa"></label>
+                </span>
+                <span class="qty-num" aria-live="polite"></span>
+                <span class="qty-inc">
+                  <label class="qi-0" for="md-cacao-1" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-1" for="md-cacao-2" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-2" for="md-cacao-3" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-3" for="md-cacao-4" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-4" for="md-cacao-5" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-5" for="md-cacao-6" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-6" for="md-cacao-7" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-7" for="md-cacao-8" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-8" for="md-cacao-9" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-9" for="md-cacao-10" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-10" for="md-cacao-11" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-11" for="md-cacao-12" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-12" for="md-cacao-13" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-13" for="md-cacao-14" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-14" for="md-cacao-15" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-15" for="md-cacao-16" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-16" for="md-cacao-17" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-17" for="md-cacao-18" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-18" for="md-cacao-19" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <label class="qi-19" for="md-cacao-20" aria-label="Tăng số lượng Cacao Sữa"></label>
+                  <span class="qi-20 qi-max" aria-disabled="true" title="Tối đa 20"></span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <input class="sr-only" type="radio" name="ship" id="ship-deli" value="giao-tan-noi" checked>
+        <input class="sr-only" type="radio" name="ship" id="ship-pick" value="nhan-tai-tiem">
+        <div class="ship-toggle" role="group" aria-label="Hình thức nhận hàng">
+          <label for="ship-deli">Giao tận nơi</label>
+          <label for="ship-pick">Nhận tại tiệm</label>
+        </div>
+
+        <div class="field field-phone">
+          <label for="ord-phone">Số điện thoại</label>
+          <input id="ord-phone" name="phone" type="tel" placeholder="09xx xxx xxx">
+        </div>
+
+        <div class="field field-table">
+          <label for="ord-table">Mã bàn</label>
+          <input id="ord-table" name="table" type="text" placeholder="Ví dụ: B06 hoặc bàn 6">
+        </div>
+
+        <div class="field">
+          <label for="ord-name">Họ và tên người nhận</label>
+          <input id="ord-name" name="name" type="text" placeholder="Ví dụ: Minh Anh" required>
+        </div>
+
+        <div class="field field-address">
+          <label for="ord-address">Địa chỉ giao hàng</label>
+          <input id="ord-address" name="address" type="text" placeholder="Ví dụ: Số nhà, đường, phường/xã...">
+        </div>
+
+        <div class="field">
+          <label for="ord-note">Ghi chú thời gian giao / ít đá</label>
+          <textarea id="ord-note" name="note" rows="2" placeholder="Ví dụ: Trà đào ít đá, giao lúc 15:30..."></textarea>
+        </div>
+
+        <button class="btn btn-forest" type="submit" style="width:100%;">Xác nhận đặt món <span class="btn-arrow">→</span></button>
+      </form>
+    </div>
+  </div>
+
+  <div class="order-toast" id="order-ok" role="status" aria-live="polite">
+    <div class="toast-card">
+      <div class="toast-check" aria-hidden="true">✓</div>
+      <h3>Đã ghi nhận yêu cầu!</h3>
+      <p>Cảm ơn bạn đã đặt bánh tại <strong>Vòng Vui!</strong></p>
+      <a class="btn btn-pink btn-sm" href="#dau">Quay lại chọn món <span class="btn-arrow">→</span></a>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sản phẩm — Vòng Vui!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Vòng Vui!</span>
+      </a>
+      <nav class="pill-nav" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a class="active" href="product.html">Sản phẩm</a>
+        <a href="policy.html">Chính sách</a>
+      </nav>
+      <a class="header-cta" href="order.html">Đặt món ngay</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="sub-hero">
+      <div class="aura-layer" aria-hidden="true">
+        <span class="orb orb-butter" style="width:420px;height:420px;right:-60px;top:-40px;"></span>
+        <span class="orb orb-cream orb-b" style="width:320px;height:320px;left:-60px;bottom:-60px;"></span>
+      </div>
+      <div class="container">
+        <h1>Thực đơn <span class="italic-accent">6 món ngon.</span></h1>
+        <p>Gồm 4 loại donut thủ công và 2 đồ uống giải ngấy. Chạm nút lọc bên dưới hoặc cuộn xuống để <strong>chọn nhiều món cùng lúc</strong>.</p>
+      </div>
+    </section>
+
+    <section class="catalog-band">
+      <div class="aura-layer" aria-hidden="true">
+        <span class="orb orb-pink" style="width:420px;height:420px;right:-110px;top:60px;opacity:0.35;"></span>
+        <span class="orb orb-sky orb-b" style="width:380px;height:380px;left:-100px;bottom:40px;opacity:0.35;"></span>
+      </div>
+      <div class="container">
+        <input class="filter-input" type="radio" name="cat" id="f-all" checked>
+        <input class="filter-input" type="radio" name="cat" id="f-donut">
+        <input class="filter-input" type="radio" name="cat" id="f-drink">
+
+        <div class="filter-bar" role="group" aria-label="Lọc danh mục sản phẩm">
+          <label for="f-all">Tất cả (6)</label>
+          <label for="f-donut">Donut (4)</label>
+          <label for="f-drink">Đồ uống (2)</label>
+        </div>
+
+        <div class="product-grid">
+          <article class="p-card bg-pink cat-donut">
+            <div>
+              <div class="p-visual"><a class="p-visual-link" href="order.html#dau" aria-label="Đặt món Dâu Hồng"><img src="images/dau.webp" alt="Donut Dâu Hồng"></a></div>
+              <span class="p-tag">Donut</span>
+              <h3>Dâu Hồng</h3>
+              <p>Phủ socola dâu hồng mịn mượt, điểm cốm đường nhiều màu giòn vui miệng.</p>
+            </div>
+            <div class="p-foot">
+              <span class="p-price">25.000đ</span>
+              <a class="btn btn-forest btn-sm" href="order.html#dau">Đặt món</a>
+            </div>
+          </article>
+
+          <article class="p-card bg-choco cat-donut">
+            <div>
+              <div class="p-visual"><a class="p-visual-link" href="order.html#choco" aria-label="Đặt món Choco Giòn"><img src="images/choco.webp" alt="Donut Choco Giòn"></a></div>
+              <span class="p-tag">Donut</span>
+              <h3>Choco Giòn</h3>
+              <p>Lớp phủ cacao đậm vị kết hợp vụn bánh giòn thơm mùi bơ.</p>
+            </div>
+            <div class="p-foot">
+              <span class="p-price">27.000đ</span>
+              <a class="btn btn-forest btn-sm" href="order.html#choco">Đặt món</a>
+            </div>
+          </article>
+
+          <article class="p-card bg-matcha cat-donut">
+            <div>
+              <div class="p-visual"><a class="p-visual-link" href="order.html#matcha" aria-label="Đặt món Mây Matcha"><img src="images/matcha.webp" alt="Donut Mây Matcha"></a></div>
+              <span class="p-tag">Donut</span>
+              <h3>Mây Matcha</h3>
+              <p>Kem trà xanh dịu nhẹ, hợp người thích vị thanh mát và ít ngọt.</p>
+            </div>
+            <div class="p-foot">
+              <span class="p-price">28.000đ</span>
+              <a class="btn btn-forest btn-sm" href="order.html#matcha">Đặt món</a>
+            </div>
+          </article>
+
+          <article class="p-card bg-yellow cat-donut">
+            <div>
+              <div class="p-visual"><a class="p-visual-link" href="order.html#duong" aria-label="Đặt món Vòng Đường"><img src="images/duong.webp" alt="Donut Vòng Đường"></a></div>
+              <span class="p-tag">Donut</span>
+              <h3>Vòng Đường</h3>
+              <p>Bánh chiên vàng ươm áo đường mịn truyền thống, cốt mềm xốp.</p>
+            </div>
+            <div class="p-foot">
+              <span class="p-price">22.000đ</span>
+              <a class="btn btn-forest btn-sm" href="order.html#duong">Đặt món</a>
+            </div>
+          </article>
+
+          <article class="p-card bg-peach cat-drink">
+            <div>
+              <div class="p-visual"><a class="p-visual-link" href="order.html#tra-dao" aria-label="Đặt món Trà Đào"><img src="images/tra-dao.webp" alt="Trà Đào"></a></div>
+              <span class="p-tag">Đồ uống</span>
+              <h3>Trà Đào</h3>
+              <p>Trà đen ủ lạnh thơm vị đào vàng, giải ngấy cực hợp với donut.</p>
+            </div>
+            <div class="p-foot">
+              <span class="p-price">25.000đ</span>
+              <a class="btn btn-forest btn-sm" href="order.html#tra-dao">Đặt món</a>
+            </div>
+          </article>
+
+          <article class="p-card bg-sky cat-drink">
+            <div>
+              <div class="p-visual"><a class="p-visual-link" href="order.html#cacao" aria-label="Đặt món Cacao Sữa"><img src="images/cacao.webp" alt="Cacao Sữa"></a></div>
+              <span class="p-tag">Đồ uống</span>
+              <h3>Cacao Sữa</h3>
+              <p>Cacao nguyên chất pha sữa tươi béo nhẹ, ngon nhất khi uống lạnh.</p>
+            </div>
+            <div class="p-foot">
+              <span class="p-price">29.000đ</span>
+              <a class="btn btn-forest btn-sm" href="order.html#cacao">Đặt món</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  
+
+    <section class="parade-band">
+      <div class="container">
+        <h2 class="parade-title">Đừng lo lắng.<br><span class="italic-accent">Hãy vui vẻ.</span></h2>
+        <a class="btn btn-butter" href="policy.html">Xem chính sách &amp; FAQ <span class="btn-arrow">→</span></a>
+      </div>
+      <div class="parade-row" aria-hidden="true">
+        <img src="images/dau.webp" alt="">
+        <img src="images/choco.webp" alt="">
+        <img src="images/matcha.webp" alt="">
+        <img src="images/duong.webp" alt="">
+        <img src="images/tra-dao.webp" alt="">
+        <img src="images/cacao.webp" alt="">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-wordmark">VÒNG VUI!</div>
+      <div class="footer-cols">
+        <div>
+          <h4>Tên tiệm &amp; Khám phá</h4>
+          <p><strong>Tiệm Donut Vòng Vui</strong></p>
+          <a href="index.html">Trang chủ</a>
+          <a href="product.html">Thực đơn 6 món</a>
+          <a href="order.html">Đặt món &amp; Chi tiết</a>
+          <a href="policy.html">Chính sách &amp; FAQ</a>
+        </div>
+        <div>
+          <h4>Liên hệ mẫu</h4>
+          <p>Góc nhỏ Đường Ngọt, Quận Vui</p>
+          <p>0900 123 456 · hello@vongvui.example</p>
+          <p>T2–T6: 08:00–21:00 · T7–CN: 08:30–22:00</p>
+        </div>
+        <div>
+          <h4>Nhóm, lớp</h4>
+          <p><strong>Nhóm Vòng Vui</strong></p>
+          <p>Lớp 12 Tin · THPT Chuyên Chu Văn An</p>
+          <p>Gia Lai (dự án Tin học 12)</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Tiệm Donut Vòng Vui</span>
+        <span>Mọi mức giá &amp; địa chỉ đều là minh họa.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
